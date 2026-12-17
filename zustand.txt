@@ -14,5 +14,5 @@ RHM.DE-minus	2026-11-05
 RHM.DE-unter	2026-12-17
 SAP.DE-minus	2026-11-17
 scan-zuletzt	2026-12-17
-ueberblick-zuletzt	2026-12-16
+ueberblick-zuletzt	2026-12-17
 VNA.DE-scan	2026-12-11|9
