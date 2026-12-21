@@ -3,7 +3,7 @@
   "code": "BRK",
   "periode": "Q3 2026",
   "stichtag": "30 Sep 2026",
-  "abgerufen": "2026-12-18",
+  "abgerufen": "2026-12-21",
   "positionen": [
     {
       "symbol": "AAPL",
@@ -14,8 +14,8 @@
       "stueck": 227917808.0,
       "kursQuartal": 333.02,
       "wert": 75901188000.0,
-      "kursAktuell": 337.2,
-      "seitQuartal": 1.26
+      "kursAktuell": 341.48,
+      "seitQuartal": 2.54
     },
     {
       "symbol": "AXP",
@@ -26,8 +26,8 @@
       "stueck": 151610700.0,
       "kursQuartal": 304.1,
       "wert": 46104814000.0,
-      "kursAktuell": 303.64,
-      "seitQuartal": -0.15
+      "kursAktuell": 299.4,
+      "seitQuartal": -1.55
     },
     {
       "symbol": "KO",
@@ -38,8 +38,8 @@
       "stueck": 400000000.0,
       "kursQuartal": 86.08,
       "wert": 34432001000.0,
-      "kursAktuell": 93.12,
-      "seitQuartal": 8.18
+      "kursAktuell": 92.97,
+      "seitQuartal": 8.0
     },
     {
       "symbol": "GOOGL",
@@ -50,8 +50,8 @@
       "stueck": 78791167.0,
       "kursQuartal": 344.08,
       "wert": 27110465000.0,
-      "kursAktuell": 282.46,
-      "seitQuartal": -17.91
+      "kursAktuell": 290.23,
+      "seitQuartal": -15.65
     },
     {
       "symbol": "BAC",
@@ -62,8 +62,8 @@
       "stueck": 455860908.0,
       "kursQuartal": 54.43,
       "wert": 24812510000.0,
-      "kursAktuell": 46.74,
-      "seitQuartal": -14.13
+      "kursAktuell": 46.99,
+      "seitQuartal": -13.67
     },
     {
       "symbol": "CVX",
@@ -74,8 +74,8 @@
       "stueck": 84375856.0,
       "kursQuartal": 204.21,
       "wert": 17230394000.0,
-      "kursAktuell": 200.16,
-      "seitQuartal": -1.98
+      "kursAktuell": 204.3,
+      "seitQuartal": 0.04
     },
     {
       "symbol": "OXY",
@@ -86,8 +86,8 @@
       "stueck": 264941431.0,
       "kursQuartal": 55.32,
       "wert": 14656560000.0,
-      "kursAktuell": 49.89,
-      "seitQuartal": -9.82
+      "kursAktuell": 51.06,
+      "seitQuartal": -7.7
     },
     {
       "symbol": "MCO",
@@ -98,8 +98,8 @@
       "stueck": 24669778.0,
       "kursQuartal": 454.13,
       "wert": 11203287000.0,
-      "kursAktuell": 473.11,
-      "seitQuartal": 4.18
+      "kursAktuell": 478.32,
+      "seitQuartal": 5.33
     },
     {
       "symbol": "CB",
@@ -110,8 +110,8 @@
       "stueck": 34249183.0,
       "kursQuartal": 325.25,
       "wert": 11139547000.0,
-      "kursAktuell": 355.1,
-      "seitQuartal": 9.18
+      "kursAktuell": 354.7,
+      "seitQuartal": 9.05
     },
     {
       "symbol": "GOOG",
@@ -122,8 +122,8 @@
       "stueck": 27188433.0,
       "kursQuartal": 340.74,
       "wert": 9264187000.0,
-      "kursAktuell": 278.21,
-      "seitQuartal": -18.35
+      "kursAktuell": 285.96,
+      "seitQuartal": -16.08
     },
     {
       "symbol": "KHC",
@@ -134,8 +134,8 @@
       "stueck": 325634818.0,
       "kursQuartal": 22.72,
       "wert": 7398423000.0,
-      "kursAktuell": 23.57,
-      "seitQuartal": 3.74
+      "kursAktuell": 23.38,
+      "seitQuartal": 2.9
     },
     {
       "symbol": "DAL",
@@ -146,8 +146,8 @@
       "stueck": 64450000.0,
       "kursQuartal": 83.46,
       "wert": 5378997000.0,
-      "kursAktuell": 82.1,
-      "seitQuartal": -1.63
+      "kursAktuell": 81.79,
+      "seitQuartal": -2.0
     },
     {
       "symbol": "DVA",
@@ -158,8 +158,8 @@
       "stueck": 28697229.0,
       "kursQuartal": 174.92,
       "wert": 5019720000.0,
-      "kursAktuell": 161.37,
-      "seitQuartal": -7.75
+      "kursAktuell": 161.41,
+      "seitQuartal": -7.72
     },
     {
       "symbol": "SIRI",
@@ -170,8 +170,8 @@
       "stueck": 124807117.0,
       "kursQuartal": 25.88,
       "wert": 3230008000.0,
-      "kursAktuell": 31.77,
-      "seitQuartal": 22.76
+      "kursAktuell": 32.35,
+      "seitQuartal": 25.0
     },
     {
       "symbol": "LEN",
@@ -182,8 +182,8 @@
       "stueck": 26034436.0,
       "kursQuartal": 81.59,
       "wert": 2124150000.0,
-      "kursAktuell": 63.94,
-      "seitQuartal": -21.63
+      "kursAktuell": 62.07,
+      "seitQuartal": -23.92
     },
     {
       "symbol": "KR",
@@ -194,8 +194,8 @@
       "stueck": 35000000.0,
       "kursQuartal": 58.62,
       "wert": 2051701000.0,
-      "kursAktuell": 68.52,
-      "seitQuartal": 16.89
+      "kursAktuell": 67.83,
+      "seitQuartal": 15.71
     },
     {
       "symbol": "VRSN",
@@ -206,8 +206,8 @@
       "stueck": 5922136.0,
       "kursQuartal": 282.01,
       "wert": 1670102000.0,
-      "kursAktuell": 332.84,
-      "seitQuartal": 18.02
+      "kursAktuell": 331.68,
+      "seitQuartal": 17.61
     },
     {
       "symbol": "LLYVK",
@@ -218,8 +218,8 @@
       "stueck": 10587143.0,
       "kursQuartal": 97.25,
       "wert": 1029599000.0,
-      "kursAktuell": 112.07,
-      "seitQuartal": 15.24
+      "kursAktuell": 113.43,
+      "seitQuartal": 16.64
     },
     {
       "symbol": "ALLY",
@@ -230,8 +230,8 @@
       "stueck": 27000000.0,
       "kursQuartal": 37.62,
       "wert": 1015741000.0,
-      "kursAktuell": 36.67,
-      "seitQuartal": -2.53
+      "kursAktuell": 36.72,
+      "seitQuartal": -2.39
     },
     {
       "symbol": "NYT",
@@ -242,8 +242,8 @@
       "stueck": 15700000.0,
       "kursQuartal": 63.7,
       "wert": 1000090000.0,
-      "kursAktuell": 74.54,
-      "seitQuartal": 17.02
+      "kursAktuell": 76.89,
+      "seitQuartal": 20.71
     },
     {
       "symbol": "BSP",
@@ -254,8 +254,8 @@
       "stueck": 20689655.0,
       "kursQuartal": 33.32,
       "wert": 689379000.0,
-      "kursAktuell": 42.34,
-      "seitQuartal": 27.07
+      "kursAktuell": 41.38,
+      "seitQuartal": 24.19
     },
     {
       "symbol": "LLYVA",
@@ -266,8 +266,8 @@
       "stueck": 4986588.0,
       "kursQuartal": 94.64,
       "wert": 471931000.0,
-      "kursAktuell": 110.21,
-      "seitQuartal": 16.45
+      "kursAktuell": 111.58,
+      "seitQuartal": 17.9
     },
     {
       "symbol": "LPX",
@@ -278,8 +278,8 @@
       "stueck": 5664793.0,
       "kursQuartal": 64.55,
       "wert": 365663000.0,
-      "kursAktuell": 69.45,
-      "seitQuartal": 7.59
+      "kursAktuell": 67.26,
+      "seitQuartal": 4.2
     },
     {
       "symbol": "NUE",
@@ -290,8 +290,8 @@
       "stueck": 1580776.0,
       "kursQuartal": 233.75,
       "wert": 369506000.0,
-      "kursAktuell": 264.57,
-      "seitQuartal": 13.19
+      "kursAktuell": 265.82,
+      "seitQuartal": 13.72
     },
     {
       "symbol": "COF",
@@ -302,8 +302,8 @@
       "stueck": 1150000.0,
       "kursQuartal": 193.07,
       "wert": 222031000.0,
-      "kursAktuell": 171.57,
-      "seitQuartal": -11.14
+      "kursAktuell": 170.39,
+      "seitQuartal": -11.75
     },
     {
       "symbol": "M",
@@ -314,8 +314,8 @@
       "stueck": 7538800.0,
       "kursQuartal": 22.77,
       "wert": 171659000.0,
-      "kursAktuell": 18.92,
-      "seitQuartal": -16.91
+      "kursAktuell": 18.13,
+      "seitQuartal": -20.38
     },
     {
       "symbol": "NVR",
@@ -326,8 +326,8 @@
       "stueck": 11112.0,
       "kursQuartal": 6154.43,
       "wert": 68388000.0,
-      "kursAktuell": 4901.84,
-      "seitQuartal": -20.35
+      "kursAktuell": 4814.56,
+      "seitQuartal": -21.77
     },
     {
       "symbol": "JEF",
@@ -338,8 +338,8 @@
       "stueck": 433558.0,
       "kursQuartal": 45.73,
       "wert": 19827000.0,
-      "kursAktuell": 40.69,
-      "seitQuartal": -11.02
+      "kursAktuell": 41.92,
+      "seitQuartal": -8.33
     },
     {
       "symbol": "LEN.B",
@@ -350,8 +350,8 @@
       "stueck": 553000.0,
       "kursQuartal": 79.99,
       "wert": 44234000.0,
-      "kursAktuell": 61.82,
-      "seitQuartal": -22.72
+      "kursAktuell": 59.78,
+      "seitQuartal": -25.27
     },
     {
       "symbol": "DHI",
@@ -362,8 +362,8 @@
       "stueck": 3564.0,
       "kursQuartal": 136.64,
       "wert": 487000.0,
-      "kursAktuell": 131.08,
-      "seitQuartal": -4.07
+      "kursAktuell": 128.06,
+      "seitQuartal": -6.28
     }
   ]
 }

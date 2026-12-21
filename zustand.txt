@@ -9,10 +9,11 @@ ipo-2026-10-08	3
 MBG.DE-scan	2026-12-18|7
 NVDA-minus	2026-12-07
 NVDA-plus	2026-12-17
-NVDA-unter	2026-12-18
+NVDA-unter	2026-12-21
 RHM.DE-minus	2026-11-05
 RHM.DE-unter	2026-12-21
 SAP.DE-minus	2026-11-17
-scan-zuletzt	2026-12-18
-ueberblick-zuletzt	2026-12-18
+scan-zuletzt	2026-12-21
+ueberblick-zuletzt	2026-12-21
 VNA.DE-scan	2026-12-18|9
+VOW3.DE-scan	2026-12-21|9
