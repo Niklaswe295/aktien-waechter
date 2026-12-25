@@ -1,6 +1,6 @@
 AAPL-plus	2026-11-04
 ALV.DE-ueber	2026-12-23
-BMW.DE-scan	2026-12-18|8
+BMW.DE-scan	2026-12-25|8
 DTE.DE-scan	2026-12-11|8
 guru-BRK	Q3 2026
 HEI.DE-scan	2026-12-23|7
@@ -13,7 +13,7 @@ NVDA-unter	2026-12-24
 RHM.DE-minus	2026-11-05
 RHM.DE-unter	2026-12-23
 SAP.DE-minus	2026-11-17
-scan-zuletzt	2026-12-24
+scan-zuletzt	2026-12-25
 ueberblick-zuletzt	2026-12-24
-VNA.DE-scan	2026-12-18|9
+VNA.DE-scan	2026-12-25|9
 VOW3.DE-scan	2026-12-21|9
